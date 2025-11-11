@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>color palate</title>
+</head>
+<body class="h-screen">
+    <div class="text-center h-20 my-20">
+        <h1 class="text-3xl font-semibold">Color Scheme Switcher</h1>
+    </div>
+    <div id="colorPalates" class="w-screen flex flex-col items-center gap-6  h-70">
+  <div class="flex flex-wrap justify-center gap-6">
+    <div id="amber" class="button w-24 h-24 bg-amber-400"></div>
+    <div id="lime" class="button w-24 h-24 bg-lime-400"></div>
+    <div id="emerald" class="button w-24 h-24 bg-emerald-400"></div>
+    <div id="cyan" class="button w-24 h-24 bg-cyan-500"></div>
+  </div>
+
+  <div>
+    <button id="reset-btn" class="bg-black text-white text-md font-semibold py-2 px-7 mt-5 rounded-sm">Reset</button>
+  </div>
+
+  <div class="text-center mt-auto">
+    <h1 class="">Try clicking on one colors above</h1>
+    <h1>to change the background color this page!</h1>
+  </div>
+</div>
+
+    
+
+    <script src="./script.js"></script>
+</body>
+</html>
